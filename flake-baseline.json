@@ -1,14 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T03:05:21Z",
+  "generatedAt": "2026-12-26T03:02:38Z",
   "window": 10,
   "threshold": 2,
   "runs": [
-    {
-      "runId": "38502607895",
-      "sourceSha": "fd6a65dfb255f40c06ea1051ab9e2b8de7b878af",
-      "recordedAt": "2026-10-14T03:40:35Z"
-    },
     {
       "runId": "38842001693",
       "sourceSha": "86d6c73df087d49d5d77fe5ccc6785ab8d45034a",
@@ -53,6 +48,11 @@
       "runId": "51710382427",
       "sourceSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "recordedAt": "2026-12-25T03:05:21Z"
+    },
+    {
+      "runId": "51884688284",
+      "sourceSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
+      "recordedAt": "2026-12-26T03:02:38Z"
     }
   ],
   "entries": {
@@ -66,16 +66,6 @@
       "lastSeenSha": "1fe0f038adb7a005571de9879af2ad56833f43e3",
       "hardFailure": false
     },
-    "Basic :: Features/DescriptionSuggestion.spec.ts :: Description Task Workflows \u203a should add and accept a requested table description": {
-      "observations": [
-        "38502607895"
-      ],
-      "project": "Basic",
-      "file": "Features/DescriptionSuggestion.spec.ts",
-      "title": "Description Task Workflows \u203a should add and accept a requested table description",
-      "lastSeenSha": "fd6a65dfb255f40c06ea1051ab9e2b8de7b878af",
-      "hardFailure": false
-    },
     "Basic :: Features/LandingPageWidgets/LandingPageContextCenter.spec.ts :: Landing page Context Center \u203a says how many pages changed this week": {
       "observations": [
         "39713219915"
@@ -86,14 +76,14 @@
       "lastSeenSha": "0b68d6b781b00e9341b52f6b5eb257e3bf41ce68",
       "hardFailure": false
     },
-    "Basic :: Features/LandingPageWidgets/LandingPageDataEstate.spec.ts :: Landing page data estate \u203a widening the range refetches the window and keeps the estate on screen": {
+    "Basic :: Features/MetricCustomUnitFlow.spec.ts :: Metric Custom Unit of Measurement Flow \u203a Should create metric and test unit of measurement updates": {
       "observations": [
-        "38502607895"
+        "51884688284"
       ],
       "project": "Basic",
-      "file": "Features/LandingPageWidgets/LandingPageDataEstate.spec.ts",
-      "title": "Landing page data estate \u203a widening the range refetches the window and keeps the estate on screen",
-      "lastSeenSha": "fd6a65dfb255f40c06ea1051ab9e2b8de7b878af",
+      "file": "Features/MetricCustomUnitFlow.spec.ts",
+      "title": "Metric Custom Unit of Measurement Flow \u203a Should create metric and test unit of measurement updates",
+      "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "hardFailure": false
     },
     "ImportExport :: Features/BulkImport.spec.ts :: Bulk Import Export \u203a Database": {
@@ -118,7 +108,6 @@
     },
     "ImportExport :: Features/BulkImport.spec.ts :: Bulk Import Export \u203a Database service": {
       "observations": [
-        "38502607895",
         "39091104477"
       ],
       "project": "ImportExport",
@@ -129,7 +118,8 @@
     },
     "Ingestion :: Features/AutoPilot.spec.ts :: Airflow \u203a Create Service and check the AutoPilot status": {
       "observations": [
-        "51710382427"
+        "51710382427",
+        "51884688284"
       ],
       "project": "Ingestion",
       "file": "Features/AutoPilot.spec.ts",
@@ -139,7 +129,8 @@
     },
     "Ingestion :: Features/AutoPilot.spec.ts :: Metabase \u203a Create Service and check the AutoPilot status": {
       "observations": [
-        "51710382427"
+        "51710382427",
+        "51884688284"
       ],
       "project": "Ingestion",
       "file": "Features/AutoPilot.spec.ts",
@@ -195,16 +186,6 @@
       "file": "Features/CuratedAssets.spec.ts",
       "title": "Curated Assets Widget \u203a Complex nested groups",
       "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
-      "hardFailure": false
-    },
-    "chromium :: Features/CuratedAssets.spec.ts :: Curated Assets Widget \u203a Test Stored Procedures with display name filter": {
-      "observations": [
-        "38502607895"
-      ],
-      "project": "chromium",
-      "file": "Features/CuratedAssets.spec.ts",
-      "title": "Curated Assets Widget \u203a Test Stored Procedures with display name filter",
-      "lastSeenSha": "fd6a65dfb255f40c06ea1051ab9e2b8de7b878af",
       "hardFailure": false
     },
     "chromium :: Features/DataQuality/TestLibrary.spec.ts :: Test Library \u203a should display test platform badges correctly": {
@@ -268,6 +249,16 @@
       "lastSeenSha": "38286a8af62e39573727bf879248f413ddca1b10",
       "hardFailure": false
     },
+    "chromium :: Flow/AddRoleAndAssignToUser.spec.ts :: Add role and assign it to the user \u203a Create role": {
+      "observations": [
+        "51884688284"
+      ],
+      "project": "chromium",
+      "file": "Flow/AddRoleAndAssignToUser.spec.ts",
+      "title": "Add role and assign it to the user \u203a Create role",
+      "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
+      "hardFailure": false
+    },
     "chromium :: Flow/NotificationAlerts.spec.ts :: Multiple Filters Alert": {
       "observations": [
         "39091104477"
@@ -286,16 +277,6 @@
       "file": "Pages/DataContracts.spec.ts",
       "title": "Data Contracts \u203a Create Data Contract and validate for Database Schema",
       "lastSeenSha": "b68f1d73b530ff98e65eeee5474df0b536cf8711",
-      "hardFailure": false
-    },
-    "chromium :: Pages/DataProducts.spec.ts :: Data Products \u203a Search Data Products": {
-      "observations": [
-        "38502607895"
-      ],
-      "project": "chromium",
-      "file": "Pages/DataProducts.spec.ts",
-      "title": "Data Products \u203a Search Data Products",
-      "lastSeenSha": "fd6a65dfb255f40c06ea1051ab9e2b8de7b878af",
       "hardFailure": false
     },
     "chromium :: Pages/Entity.spec.ts :: Api Endpoint \u203a Inactive Announcement create & delete": {
@@ -624,20 +605,11 @@
       "title": "Storage Service \u203a Inactive Announcement create & delete",
       "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
       "hardFailure": true
-    },
-    "chromium :: Pages/TasksUIFlow.spec.ts :: Task Activity Feed Integration \u203a Verify task shows correct metadata": {
-      "observations": [
-        "38502607895"
-      ],
-      "project": "chromium",
-      "file": "Pages/TasksUIFlow.spec.ts",
-      "title": "Task Activity Feed Integration \u203a Verify task shows correct metadata",
-      "lastSeenSha": "fd6a65dfb255f40c06ea1051ab9e2b8de7b878af",
-      "hardFailure": false
     }
   },
   "stableIds": [
-    "ImportExport :: Features/BulkImport.spec.ts :: Bulk Import Export \u203a Database service",
+    "Ingestion :: Features/AutoPilot.spec.ts :: Airflow \u203a Create Service and check the AutoPilot status",
+    "Ingestion :: Features/AutoPilot.spec.ts :: Metabase \u203a Create Service and check the AutoPilot status",
     "chromium :: Features/DataQuality/TestLibrary.spec.ts :: Test Library \u203a should display test platform badges correctly",
     "chromium :: Pages/Entity.spec.ts :: Api Endpoint \u203a Inactive Announcement create & delete",
     "chromium :: Pages/Entity.spec.ts :: Chart \u203a Inactive Announcement create & delete",
@@ -668,6 +640,8 @@
     "chromium :: Pages/ServiceEntity.spec.ts :: Storage Service \u203a Inactive Announcement create & delete"
   ],
   "hardFailureStableIds": [
+    "Ingestion :: Features/AutoPilot.spec.ts :: Airflow \u203a Create Service and check the AutoPilot status",
+    "Ingestion :: Features/AutoPilot.spec.ts :: Metabase \u203a Create Service and check the AutoPilot status",
     "chromium :: Pages/Entity.spec.ts :: Api Endpoint \u203a Inactive Announcement create & delete",
     "chromium :: Pages/Entity.spec.ts :: Chart \u203a Inactive Announcement create & delete",
     "chromium :: Pages/Entity.spec.ts :: Container \u203a Inactive Announcement create & delete",
