@@ -1,14 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T03:02:38Z",
+  "generatedAt": "2026-12-27T03:05:54Z",
   "window": 10,
   "threshold": 2,
   "runs": [
-    {
-      "runId": "38842001693",
-      "sourceSha": "86d6c73df087d49d5d77fe5ccc6785ab8d45034a",
-      "recordedAt": "2026-10-16T03:43:04Z"
-    },
     {
       "runId": "38996045093",
       "sourceSha": "b68f1d73b530ff98e65eeee5474df0b536cf8711",
@@ -53,6 +48,11 @@
       "runId": "51884688284",
       "sourceSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "recordedAt": "2026-12-26T03:02:38Z"
+    },
+    {
+      "runId": "52045135928",
+      "sourceSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
+      "recordedAt": "2026-12-27T03:05:54Z"
     }
   ],
   "entries": {
@@ -83,6 +83,16 @@
       "project": "Basic",
       "file": "Features/MetricCustomUnitFlow.spec.ts",
       "title": "Metric Custom Unit of Measurement Flow \u203a Should create metric and test unit of measurement updates",
+      "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
+      "hardFailure": false
+    },
+    "Basic :: Pages/UserCreationWithPersona.spec.ts :: Create user with persona \u203a Create user with persona and verify on profile": {
+      "observations": [
+        "52045135928"
+      ],
+      "project": "Basic",
+      "file": "Pages/UserCreationWithPersona.spec.ts",
+      "title": "Create user with persona \u203a Create user with persona and verify on profile",
       "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "hardFailure": false
     },
@@ -119,7 +129,8 @@
     "Ingestion :: Features/AutoPilot.spec.ts :: Airflow \u203a Create Service and check the AutoPilot status": {
       "observations": [
         "51710382427",
-        "51884688284"
+        "51884688284",
+        "52045135928"
       ],
       "project": "Ingestion",
       "file": "Features/AutoPilot.spec.ts",
@@ -130,7 +141,8 @@
     "Ingestion :: Features/AutoPilot.spec.ts :: Metabase \u203a Create Service and check the AutoPilot status": {
       "observations": [
         "51710382427",
-        "51884688284"
+        "51884688284",
+        "52045135928"
       ],
       "project": "Ingestion",
       "file": "Features/AutoPilot.spec.ts",
@@ -138,9 +150,20 @@
       "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "hardFailure": true
     },
+    "Ingestion :: Features/AutoPilot.spec.ts :: Rest \u203a Create Service and check the AutoPilot status": {
+      "observations": [
+        "52045135928"
+      ],
+      "project": "Ingestion",
+      "file": "Features/AutoPilot.spec.ts",
+      "title": "Rest \u203a Create Service and check the AutoPilot status",
+      "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
+      "hardFailure": false
+    },
     "Knowledge Graph :: Features/KnowledgeGraph.spec.ts :: Knowledge Graph \u203a hover reveals the exact predicate and clicking a canvas edge pins it": {
       "observations": [
-        "51710382427"
+        "51710382427",
+        "52045135928"
       ],
       "project": "Knowledge Graph",
       "file": "Features/KnowledgeGraph.spec.ts",
@@ -229,16 +252,6 @@
       "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
       "hardFailure": false
     },
-    "chromium :: Features/Tasks/TaskNavigation.spec.ts :: Task Navigation - Activity Feed Widget \u203a task link should contain correct entity FQN, not task ID": {
-      "observations": [
-        "38842001693"
-      ],
-      "project": "chromium",
-      "file": "Features/Tasks/TaskNavigation.spec.ts",
-      "title": "Task Navigation - Activity Feed Widget \u203a task link should contain correct entity FQN, not task ID",
-      "lastSeenSha": "86d6c73df087d49d5d77fe5ccc6785ab8d45034a",
-      "hardFailure": false
-    },
     "chromium :: Features/Topic.spec.ts :: Topic entity specific tests \u203a Copy nested field link should include full hierarchical path": {
       "observations": [
         "39091104477"
@@ -281,7 +294,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Api Endpoint \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -292,7 +304,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Chart \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -303,7 +314,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Container \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -314,7 +324,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Dashboard Data Model \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -325,7 +334,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Dashboard \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -336,7 +344,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Directory \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -347,7 +354,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: File \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -358,7 +364,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Metric \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -369,7 +374,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Ml Model \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -380,7 +384,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Pipeline \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -391,7 +394,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Search Index \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -402,7 +404,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Spreadsheet \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -413,7 +414,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Stored Procedure \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -424,7 +424,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Table \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -435,7 +434,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Topic \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -446,7 +444,6 @@
     },
     "chromium :: Pages/Entity.spec.ts :: Worksheet \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -477,7 +474,6 @@
     },
     "chromium :: Pages/ServiceEntity.spec.ts :: Api Service \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -488,7 +484,6 @@
     },
     "chromium :: Pages/ServiceEntity.spec.ts :: Dashboard Service \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -499,7 +494,6 @@
     },
     "chromium :: Pages/ServiceEntity.spec.ts :: Database Schema \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -510,7 +504,6 @@
     },
     "chromium :: Pages/ServiceEntity.spec.ts :: Database Service \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -521,7 +514,6 @@
     },
     "chromium :: Pages/ServiceEntity.spec.ts :: Database \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -542,7 +534,6 @@
     },
     "chromium :: Pages/ServiceEntity.spec.ts :: Drive Service \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -553,7 +544,6 @@
     },
     "chromium :: Pages/ServiceEntity.spec.ts :: Messaging Service \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -564,7 +554,6 @@
     },
     "chromium :: Pages/ServiceEntity.spec.ts :: Mlmodel Service \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -575,7 +564,6 @@
     },
     "chromium :: Pages/ServiceEntity.spec.ts :: Pipeline Service \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -586,7 +574,6 @@
     },
     "chromium :: Pages/ServiceEntity.spec.ts :: Search Index Service \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -597,7 +584,6 @@
     },
     "chromium :: Pages/ServiceEntity.spec.ts :: Storage Service \u203a Inactive Announcement create & delete": {
       "observations": [
-        "38842001693",
         "39534846171"
       ],
       "project": "chromium",
@@ -610,64 +596,11 @@
   "stableIds": [
     "Ingestion :: Features/AutoPilot.spec.ts :: Airflow \u203a Create Service and check the AutoPilot status",
     "Ingestion :: Features/AutoPilot.spec.ts :: Metabase \u203a Create Service and check the AutoPilot status",
-    "chromium :: Features/DataQuality/TestLibrary.spec.ts :: Test Library \u203a should display test platform badges correctly",
-    "chromium :: Pages/Entity.spec.ts :: Api Endpoint \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Chart \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Container \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Dashboard Data Model \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Dashboard \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Directory \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: File \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Metric \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Ml Model \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Pipeline \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Search Index \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Spreadsheet \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Stored Procedure \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Table \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Topic \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Worksheet \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Api Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Dashboard Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Database Schema \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Database Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Database \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Drive Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Messaging Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Mlmodel Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Pipeline Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Search Index Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Storage Service \u203a Inactive Announcement create & delete"
+    "Knowledge Graph :: Features/KnowledgeGraph.spec.ts :: Knowledge Graph \u203a hover reveals the exact predicate and clicking a canvas edge pins it",
+    "chromium :: Features/DataQuality/TestLibrary.spec.ts :: Test Library \u203a should display test platform badges correctly"
   ],
   "hardFailureStableIds": [
     "Ingestion :: Features/AutoPilot.spec.ts :: Airflow \u203a Create Service and check the AutoPilot status",
-    "Ingestion :: Features/AutoPilot.spec.ts :: Metabase \u203a Create Service and check the AutoPilot status",
-    "chromium :: Pages/Entity.spec.ts :: Api Endpoint \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Chart \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Container \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Dashboard Data Model \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Dashboard \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Directory \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: File \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Metric \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Ml Model \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Pipeline \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Search Index \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Spreadsheet \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Stored Procedure \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Table \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Topic \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/Entity.spec.ts :: Worksheet \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Api Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Dashboard Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Database Schema \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Database Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Database \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Drive Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Messaging Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Mlmodel Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Pipeline Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Search Index Service \u203a Inactive Announcement create & delete",
-    "chromium :: Pages/ServiceEntity.spec.ts :: Storage Service \u203a Inactive Announcement create & delete"
+    "Ingestion :: Features/AutoPilot.spec.ts :: Metabase \u203a Create Service and check the AutoPilot status"
   ]
 }
