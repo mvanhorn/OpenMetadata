@@ -1,14 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T03:06:17Z",
+  "generatedAt": "2026-12-30T03:04:04Z",
   "window": 10,
   "threshold": 2,
   "runs": [
-    {
-      "runId": "39091104477",
-      "sourceSha": "38286a8af62e39573727bf879248f413ddca1b10",
-      "recordedAt": "2026-10-18T03:18:25Z"
-    },
     {
       "runId": "39191651889",
       "sourceSha": "1fe0f038adb7a005571de9879af2ad56833f43e3",
@@ -53,6 +48,11 @@
       "runId": "52210660104",
       "sourceSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "recordedAt": "2026-12-28T03:06:17Z"
+    },
+    {
+      "runId": "52663978531",
+      "sourceSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
+      "recordedAt": "2026-12-30T03:04:04Z"
     }
   ],
   "entries": {
@@ -96,32 +96,13 @@
       "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "hardFailure": false
     },
-    "ImportExport :: Features/BulkImport.spec.ts :: Bulk Import Export \u203a Database Schema": {
-      "observations": [
-        "39091104477"
-      ],
-      "project": "ImportExport",
-      "file": "Features/BulkImport.spec.ts",
-      "title": "Bulk Import Export \u203a Database Schema",
-      "lastSeenSha": "38286a8af62e39573727bf879248f413ddca1b10",
-      "hardFailure": false
-    },
-    "ImportExport :: Features/BulkImport.spec.ts :: Bulk Import Export \u203a Database service": {
-      "observations": [
-        "39091104477"
-      ],
-      "project": "ImportExport",
-      "file": "Features/BulkImport.spec.ts",
-      "title": "Bulk Import Export \u203a Database service",
-      "lastSeenSha": "38286a8af62e39573727bf879248f413ddca1b10",
-      "hardFailure": false
-    },
     "Ingestion :: Features/AutoPilot.spec.ts :: Airflow \u203a Create Service and check the AutoPilot status": {
       "observations": [
         "51710382427",
         "51884688284",
         "52045135928",
-        "52210660104"
+        "52210660104",
+        "52663978531"
       ],
       "project": "Ingestion",
       "file": "Features/AutoPilot.spec.ts",
@@ -134,7 +115,8 @@
         "51710382427",
         "51884688284",
         "52045135928",
-        "52210660104"
+        "52210660104",
+        "52663978531"
       ],
       "project": "Ingestion",
       "file": "Features/AutoPilot.spec.ts",
@@ -205,7 +187,6 @@
     },
     "chromium :: Features/DataQuality/TestLibrary.spec.ts :: Test Library \u203a should display test platform badges correctly": {
       "observations": [
-        "39091104477",
         "39713219915"
       ],
       "project": "chromium",
@@ -244,35 +225,16 @@
       "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
       "hardFailure": false
     },
-    "chromium :: Features/Topic.spec.ts :: Topic entity specific tests \u203a Copy nested field link should include full hierarchical path": {
-      "observations": [
-        "39091104477"
-      ],
-      "project": "chromium",
-      "file": "Features/Topic.spec.ts",
-      "title": "Topic entity specific tests \u203a Copy nested field link should include full hierarchical path",
-      "lastSeenSha": "38286a8af62e39573727bf879248f413ddca1b10",
-      "hardFailure": false
-    },
     "chromium :: Flow/AddRoleAndAssignToUser.spec.ts :: Add role and assign it to the user \u203a Create role": {
       "observations": [
-        "51884688284"
+        "51884688284",
+        "52663978531"
       ],
       "project": "chromium",
       "file": "Flow/AddRoleAndAssignToUser.spec.ts",
       "title": "Add role and assign it to the user \u203a Create role",
       "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "hardFailure": false
-    },
-    "chromium :: Flow/NotificationAlerts.spec.ts :: Multiple Filters Alert": {
-      "observations": [
-        "39091104477"
-      ],
-      "project": "chromium",
-      "file": "Flow/NotificationAlerts.spec.ts",
-      "title": "Multiple Filters Alert",
-      "lastSeenSha": "38286a8af62e39573727bf879248f413ddca1b10",
-      "hardFailure": true
     },
     "chromium :: Pages/Entity.spec.ts :: Api Endpoint \u203a Inactive Announcement create & delete": {
       "observations": [
@@ -434,16 +396,6 @@
       "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
       "hardFailure": true
     },
-    "chromium :: Pages/ExplorePageRightPanel.spec.ts :: Right Panel Test Suite \u203a Explore page right panel tests \u203a Data Steward User - Permission Verification \u203a Should allow Data Steward to edit owners for topic": {
-      "observations": [
-        "39091104477"
-      ],
-      "project": "chromium",
-      "file": "Pages/ExplorePageRightPanel.spec.ts",
-      "title": "Right Panel Test Suite \u203a Explore page right panel tests \u203a Data Steward User - Permission Verification \u203a Should allow Data Steward to edit owners for topic",
-      "lastSeenSha": "38286a8af62e39573727bf879248f413ddca1b10",
-      "hardFailure": false
-    },
     "chromium :: Pages/Lineage/DataAssetLineage.spec.ts :: Column Level Lineage \u203a Column lineage for dashboard -> dashboard": {
       "observations": [
         "39360663107"
@@ -579,7 +531,7 @@
     "Ingestion :: Features/AutoPilot.spec.ts :: Airflow \u203a Create Service and check the AutoPilot status",
     "Ingestion :: Features/AutoPilot.spec.ts :: Metabase \u203a Create Service and check the AutoPilot status",
     "Knowledge Graph :: Features/KnowledgeGraph.spec.ts :: Knowledge Graph \u203a hover reveals the exact predicate and clicking a canvas edge pins it",
-    "chromium :: Features/DataQuality/TestLibrary.spec.ts :: Test Library \u203a should display test platform badges correctly"
+    "chromium :: Flow/AddRoleAndAssignToUser.spec.ts :: Add role and assign it to the user \u203a Create role"
   ],
   "hardFailureStableIds": [
     "Ingestion :: Features/AutoPilot.spec.ts :: Airflow \u203a Create Service and check the AutoPilot status",
