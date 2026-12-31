@@ -1,14 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T03:04:04Z",
+  "generatedAt": "2026-12-31T03:03:15Z",
   "window": 10,
   "threshold": 2,
   "runs": [
-    {
-      "runId": "39191651889",
-      "sourceSha": "1fe0f038adb7a005571de9879af2ad56833f43e3",
-      "recordedAt": "2026-10-19T03:21:08Z"
-    },
     {
       "runId": "39360663107",
       "sourceSha": "33485c661e853f0354e429555c58438782d42609",
@@ -53,19 +48,14 @@
       "runId": "52663978531",
       "sourceSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "recordedAt": "2026-12-30T03:04:04Z"
+    },
+    {
+      "runId": "52887357894",
+      "sourceSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
+      "recordedAt": "2026-12-31T03:03:15Z"
     }
   ],
   "entries": {
-    "Basic :: Features/CustomizeDetailPage.spec.ts :: Persona customization \u203a customize tab label should only render if it's customize by user": {
-      "observations": [
-        "39191651889"
-      ],
-      "project": "Basic",
-      "file": "Features/CustomizeDetailPage.spec.ts",
-      "title": "Persona customization \u203a customize tab label should only render if it's customize by user",
-      "lastSeenSha": "1fe0f038adb7a005571de9879af2ad56833f43e3",
-      "hardFailure": false
-    },
     "Basic :: Features/LandingPageWidgets/LandingPageContextCenter.spec.ts :: Landing page Context Center \u203a says how many pages changed this week": {
       "observations": [
         "39713219915"
@@ -102,7 +92,8 @@
         "51884688284",
         "52045135928",
         "52210660104",
-        "52663978531"
+        "52663978531",
+        "52887357894"
       ],
       "project": "Ingestion",
       "file": "Features/AutoPilot.spec.ts",
@@ -116,7 +107,8 @@
         "51884688284",
         "52045135928",
         "52210660104",
-        "52663978531"
+        "52663978531",
+        "52887357894"
       ],
       "project": "Ingestion",
       "file": "Features/AutoPilot.spec.ts",
@@ -145,16 +137,6 @@
       "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "hardFailure": false
     },
-    "chromium :: Features/AIMode/InboxTasks.spec.ts :: Inbox \u2014 Triage \u203a filters the queue across the Open, All and Closed statuses": {
-      "observations": [
-        "39191651889"
-      ],
-      "project": "chromium",
-      "file": "Features/AIMode/InboxTasks.spec.ts",
-      "title": "Inbox \u2014 Triage \u203a filters the queue across the Open, All and Closed statuses",
-      "lastSeenSha": "1fe0f038adb7a005571de9879af2ad56833f43e3",
-      "hardFailure": false
-    },
     "chromium :: Features/ClassificationTagUsage.spec.ts :: Classification tag usage counts \u203a opens the tagged assets from the usage count": {
       "observations": [
         "39713219915"
@@ -177,7 +159,8 @@
     },
     "chromium :: Features/CuratedAssets.spec.ts :: Curated Assets Widget \u203a Complex nested groups": {
       "observations": [
-        "51710382427"
+        "51710382427",
+        "52887357894"
       ],
       "project": "chromium",
       "file": "Features/CuratedAssets.spec.ts",
@@ -531,6 +514,7 @@
     "Ingestion :: Features/AutoPilot.spec.ts :: Airflow \u203a Create Service and check the AutoPilot status",
     "Ingestion :: Features/AutoPilot.spec.ts :: Metabase \u203a Create Service and check the AutoPilot status",
     "Knowledge Graph :: Features/KnowledgeGraph.spec.ts :: Knowledge Graph \u203a hover reveals the exact predicate and clicking a canvas edge pins it",
+    "chromium :: Features/CuratedAssets.spec.ts :: Curated Assets Widget \u203a Complex nested groups",
     "chromium :: Flow/AddRoleAndAssignToUser.spec.ts :: Add role and assign it to the user \u203a Create role"
   ],
   "hardFailureStableIds": [
