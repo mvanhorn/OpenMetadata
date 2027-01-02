@@ -1,14 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T03:00:58Z",
+  "generatedAt": "2027-01-02T03:02:46Z",
   "window": 10,
   "threshold": 2,
   "runs": [
-    {
-      "runId": "39534846171",
-      "sourceSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "recordedAt": "2026-10-21T03:24:30Z"
-    },
     {
       "runId": "39713219915",
       "sourceSha": "0b68d6b781b00e9341b52f6b5eb257e3bf41ce68",
@@ -53,6 +48,11 @@
       "runId": "53076706199",
       "sourceSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "recordedAt": "2027-01-01T03:00:58Z"
+    },
+    {
+      "runId": "53236527215",
+      "sourceSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
+      "recordedAt": "2027-01-02T03:02:46Z"
     }
   ],
   "entries": {
@@ -94,7 +94,8 @@
         "52210660104",
         "52663978531",
         "52887357894",
-        "53076706199"
+        "53076706199",
+        "53236527215"
       ],
       "project": "Ingestion",
       "file": "Features/AutoPilot.spec.ts",
@@ -110,7 +111,8 @@
         "52210660104",
         "52663978531",
         "52887357894",
-        "53076706199"
+        "53076706199",
+        "53236527215"
       ],
       "project": "Ingestion",
       "file": "Features/AutoPilot.spec.ts",
@@ -190,316 +192,27 @@
       "lastSeenSha": "db2643864be8a6a12403d264c69cc3f1301b16df",
       "hardFailure": false
     },
-    "chromium :: Features/OntologyNativeStudio.spec.ts :: Native Ontology Studio \u203a authors a native model through the shared View, Edit, and Query shell": {
+    "chromium :: Flow/AIRegistrySkillPublication.spec.ts :: A reviewed archive publishes the uploaded Markdown and nested file across later draft edits": {
       "observations": [
-        "39534846171"
+        "53236527215"
       ],
       "project": "chromium",
-      "file": "Features/OntologyNativeStudio.spec.ts",
-      "title": "Native Ontology Studio \u203a authors a native model through the shared View, Edit, and Query shell",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
+      "file": "Flow/AIRegistrySkillPublication.spec.ts",
+      "title": "A reviewed archive publishes the uploaded Markdown and nested file across later draft edits",
+      "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "hardFailure": true
-    },
-    "chromium :: Features/Table.spec.ts :: Large Table Column Search & Copy Link \u203a Opening and closing a column detail panel on page 2 keeps the columns list on page 2": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Features/Table.spec.ts",
-      "title": "Large Table Column Search & Copy Link \u203a Opening and closing a column detail panel on page 2 keeps the columns list on page 2",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": false
     },
     "chromium :: Flow/AddRoleAndAssignToUser.spec.ts :: Add role and assign it to the user \u203a Create role": {
       "observations": [
         "51884688284",
-        "52663978531"
+        "52663978531",
+        "53236527215"
       ],
       "project": "chromium",
       "file": "Flow/AddRoleAndAssignToUser.spec.ts",
       "title": "Add role and assign it to the user \u203a Create role",
       "lastSeenSha": "16e1f4b9f42125e3b93a20e4b66abd157a1fd542",
       "hardFailure": false
-    },
-    "chromium :: Pages/Entity.spec.ts :: Api Endpoint \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Api Endpoint \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Chart \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Chart \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Container \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Container \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Dashboard Data Model \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Dashboard Data Model \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Dashboard \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Dashboard \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Directory \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Directory \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: File \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "File \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Metric \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Metric \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Ml Model \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Ml Model \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Pipeline \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Pipeline \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Search Index \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Search Index \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Spreadsheet \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Spreadsheet \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Stored Procedure \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Stored Procedure \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Table \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Table \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Topic \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Topic \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/Entity.spec.ts :: Worksheet \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/Entity.spec.ts",
-      "title": "Worksheet \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Api Service \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Api Service \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Dashboard Service \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Dashboard Service \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Database Schema \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Database Schema \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Database Service \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Database Service \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Database \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Database \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Delete Dashboard Service": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Delete Dashboard Service",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": false
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Drive Service \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Drive Service \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Messaging Service \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Messaging Service \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Mlmodel Service \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Mlmodel Service \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Pipeline Service \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Pipeline Service \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Search Index Service \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Search Index Service \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
-    },
-    "chromium :: Pages/ServiceEntity.spec.ts :: Storage Service \u203a Inactive Announcement create & delete": {
-      "observations": [
-        "39534846171"
-      ],
-      "project": "chromium",
-      "file": "Pages/ServiceEntity.spec.ts",
-      "title": "Storage Service \u203a Inactive Announcement create & delete",
-      "lastSeenSha": "adb1d317f68e6e4c87e06ff6bc6fe3f6b9b55a47",
-      "hardFailure": true
     }
   },
   "stableIds": [
